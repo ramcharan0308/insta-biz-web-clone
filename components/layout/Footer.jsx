@@ -26,9 +26,8 @@ const STARS = [
   [92, 33, 1.2],
 ];
 
-// baked into the static shell, refreshed whenever the cache is
+// baked into the static shell
 async function CopyrightYear() {
-  "use cache";
   return new Date().getFullYear();
 }
 
