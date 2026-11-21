@@ -1,0 +1,16 @@
+// the three steps shown in the home page chat
+
+export const steps = [
+  {
+    text: "Select your preferred breed or tell us what you're looking for. We'll guide you based on availability and your lifestyle.",
+    title: "Choose your breed",
+  },
+  {
+    text: "Our team will share real photos, health details, and all necessary information directly on WhatsApp.",
+    title: "Get photos & details",
+  },
+  {
+    text: "Once confirmed, we handle everything professionally and ensure your puppy reaches you safely and stress-free.",
+    title: "Secure & safe delivery",
+  },
+];
