@@ -5,6 +5,7 @@ A high-fidelity web clone of the TeddyPups U.A.E. boutique puppy showroom, built
 > **Disclaimer**: This project was developed as a technical interview assignment for **Insta Biz Web**, using the public TeddyPups U.A.E. website as a reference for visual fidelity and interaction design. It is not affiliated with, sponsored by, or an official representation of the original TeddyPups business.
 
 Repository: [https://github.com/ramcharan0308/insta-biz-web-clone.git](https://github.com/ramcharan0308/insta-biz-web-clone.git)
+
 Live Website: [https://insta-biz-web-clone.vadthyaramcharan369.workers.dev](https://insta-biz-web-clone.vadthyaramcharan369.workers.dev)
  
 ---
